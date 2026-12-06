@@ -16,7 +16,7 @@ const ALL_RESOURCE_TYPES = [
 const RULE_ID_BASE = 700000;
 const LOG_LIMIT = 300;
 
-const EXT_VERSION = '1.1.7';
+const EXT_VERSION = '1.1.8';
 
 
 const DEFAULT_SITES = [
@@ -892,7 +892,7 @@ async function fetchAccountSnapshotInPage() {
     });
   }
 
-  const todayKey = serverDay || localToday;
+  const todayKey = localToday;
   out.todayKey = todayKey;
   out.localTodayKey = localToday;
   out.serverDay = serverDay;
